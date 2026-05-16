@@ -1,0 +1,311 @@
+.myads-page {
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+/* ─── Header ─── */
+.myads-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.myads-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--olx-text-primary);
+  margin-bottom: 4px;
+}
+
+.myads-sub {
+  font-size: 14px;
+  color: var(--olx-text-muted);
+}
+
+.myads-post-btn {
+  padding: 11px 22px;
+  background: var(--olx-yellow);
+  color: var(--olx-blue);
+  font-size: 14px;
+  font-weight: 800;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+.myads-post-btn:hover { background: var(--olx-yellow-hover); }
+
+/* ─── Toast ─── */
+.myads-toast {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  color: #2e7d32;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ─── Empty ─── */
+.myads-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 0;
+  text-align: center;
+}
+.myads-empty-icon { font-size: 56px; }
+.myads-empty h2 { font-size: 20px; font-weight: 800; }
+.myads-empty p  { font-size: 14px; color: var(--olx-text-muted); }
+
+.myads-empty-btn {
+  margin-top: 8px;
+  padding: 12px 28px;
+  background: var(--olx-yellow);
+  color: var(--olx-blue);
+  font-size: 14px;
+  font-weight: 800;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.myads-empty-btn:hover { background: var(--olx-yellow-hover); }
+
+/* ─── List ─── */
+.myads-list { display: flex; flex-direction: column; gap: 16px; }
+
+/* ─── Card ─── */
+.myads-card {
+  background: var(--olx-white);
+  border-radius: 10px;
+  border: 1px solid var(--olx-border);
+  display: flex;
+  gap: 0;
+  overflow: hidden;
+  transition: box-shadow 0.18s;
+}
+.myads-card:hover { box-shadow: var(--olx-card-shadow-hover); }
+
+/* ─── Card Image ─── */
+.myads-card-img-wrap {
+  width: 180px;
+  flex-shrink: 0;
+  cursor: pointer;
+  overflow: hidden;
+  background: var(--olx-light-bg);
+}
+
+.myads-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s;
+}
+.myads-card-img-wrap:hover .myads-card-img { transform: scale(1.05); }
+
+.myads-card-img-placeholder {
+  width: 180px;
+  height: 130px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  background: #edf1f2;
+}
+
+@media (max-width: 600px) {
+  .myads-card { flex-direction: column; }
+  .myads-card-img-wrap { width: 100%; height: 200px; }
+  .myads-card-img-placeholder { width: 100%; height: 200px; }
+}
+
+/* ─── Card Info ─── */
+.myads-card-info {
+  flex: 1;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.myads-card-main { flex: 1; }
+
+.myads-card-category {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--olx-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.myads-card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--olx-text-primary);
+  margin-bottom: 6px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+.myads-card-title:hover { color: var(--olx-blue); }
+
+.myads-card-price {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--olx-blue);
+  margin-bottom: 8px;
+}
+
+.myads-card-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--olx-text-muted);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.myads-card-desc {
+  font-size: 13px;
+  color: var(--olx-text-muted);
+  line-height: 1.5;
+  margin-top: 6px;
+}
+
+/* ─── Card Actions ─── */
+.myads-card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--olx-border);
+}
+
+/* ─── Buttons ─── */
+.myads-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.myads-btn--view {
+  background: var(--olx-light-bg);
+  color: var(--olx-blue);
+  border: 1.5px solid var(--olx-blue);
+}
+.myads-btn--view:hover { background: #e0f0f3; }
+
+.myads-btn--edit {
+  background: var(--olx-yellow);
+  color: var(--olx-blue);
+}
+.myads-btn--edit:hover { background: var(--olx-yellow-hover); }
+
+.myads-btn--delete {
+  background: #fff5f5;
+  color: var(--olx-red);
+  border: 1.5px solid var(--olx-red);
+}
+.myads-btn--delete:hover:not(:disabled) { background: var(--olx-red); color: white; }
+.myads-btn--delete:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.myads-btn--save {
+  background: var(--olx-blue);
+  color: white;
+  padding: 10px 24px;
+}
+.myads-btn--save:hover { background: #004f5a; }
+
+.myads-btn--cancel {
+  background: var(--olx-light-bg);
+  color: var(--olx-text-muted);
+  border: 1.5px solid var(--olx-border);
+  padding: 10px 20px;
+}
+.myads-btn--cancel:hover { background: #e0e6e8; }
+
+/* ─── Edit Form ─── */
+.myads-edit-form { display: flex; flex-direction: column; gap: 12px; }
+
+.myads-edit-field { display: flex; flex-direction: column; gap: 4px; }
+.myads-edit-field label { font-size: 12px; font-weight: 700; color: var(--olx-text-muted); }
+
+.myads-edit-input {
+  padding: 8px 12px;
+  border: 1.5px solid var(--olx-border);
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.15s;
+}
+.myads-edit-input:focus { border-color: var(--olx-blue); }
+
+.myads-edit-textarea {
+  padding: 8px 12px;
+  border: 1.5px solid var(--olx-border);
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.15s;
+}
+.myads-edit-textarea:focus { border-color: var(--olx-blue); }
+
+.myads-edit-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
+
+/* ─── Delete Modal ─── */
+.myads-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  padding: 16px;
+}
+
+.myads-modal {
+  background: var(--olx-white);
+  border-radius: 12px;
+  padding: 32px 28px;
+  max-width: 400px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+  animation: modalIn 0.2s ease;
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.myads-modal-title {
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.myads-modal-text {
+  font-size: 14px;
+  color: var(--olx-text-muted);
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.myads-modal-actions { display: flex; gap: 12px; }

@@ -1,0 +1,76 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --olx-blue: #002f34;
+  --olx-yellow: #ffce32;
+  --olx-yellow-hover: #f0bc00;
+  --olx-light-bg: #f2f4f5;
+  --olx-border: #d8dfe0;
+  --olx-text-primary: #002f34;
+  --olx-text-secondary: #3a3a3a;
+  --olx-text-muted: #8f9497;
+  --olx-white: #ffffff;
+  --olx-green: #23e5db;
+  --olx-red: #e53935;
+  --olx-card-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  --olx-card-shadow-hover: 0 4px 16px rgba(0,0,0,0.16);
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--olx-light-bg);
+  color: var(--olx-text-primary);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ─── Utility ─── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }

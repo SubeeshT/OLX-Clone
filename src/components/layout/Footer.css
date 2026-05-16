@@ -1,0 +1,152 @@
+/* ─── Footer Main ─── */
+.footer {
+  background: var(--olx-white);
+  margin-top: 40px;
+}
+
+.footer__main {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 16px 28px;
+  background: #f2f4f5;
+}
+
+.footer__heading {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--olx-text-primary);
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.footer__col { flex: 1; min-width: 140px; }
+.footer__col--social { min-width: 200px; }
+
+.footer__col ul { display: flex; flex-direction: column; gap: 8px; }
+
+.footer__link {
+  font-size: 13px;
+  color: var(--olx-text-secondary);
+  transition: color 0.15s;
+}
+.footer__link:hover { color: var(--olx-blue); text-decoration: underline; }
+
+/* ─── Social Icons ─── */
+.footer__social {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.footer__social-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  transition: opacity 0.15s;
+}
+.footer__social-icon:hover { opacity: 0.85; }
+.footer__social-icon--fb { background: #1877f2; }
+.footer__social-icon--ig { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); font-size: 16px; }
+.footer__social-icon--yt { background: #ff0000; }
+.footer__social-icon--x  { background: #000; }
+.footer__social-icon--wa { background: #25d366; font-size: 16px; }
+.footer__social-icon--li { background: #0077b5; }
+
+/* ─── App Buttons ─── */
+.footer__apps { display: flex; flex-direction: column; gap: 8px; }
+
+.footer__app-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #222;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.15s;
+  width: fit-content;
+}
+.footer__app-btn:hover { background: #333; }
+.footer__app-btn > span:first-child { font-size: 22px; }
+.footer__app-btn div { display: flex; flex-direction: column; }
+.footer__app-sub  { font-size: 10px; opacity: 0.8; }
+.footer__app-name { font-size: 14px; font-weight: 700; }
+
+/* ─── Bottom Brand Bar ─── */
+.footer__bottom {
+  background: #002f34;
+  padding: 20px 16px;
+}
+
+.footer__bottom-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer__brand-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.footer__brand-label {
+  font-size: 12px;
+  font-weight: 800;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.footer__brand-sep { color: rgba(255,255,255,0.4); }
+
+.footer__brand-item {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.8);
+  transition: color 0.15s;
+}
+.footer__brand-item:hover { color: white; }
+.footer__brand-olx { color: var(--olx-yellow); font-weight: 900; font-size: 16px; }
+
+/* ─── Copyright ─── */
+.footer__copyright {
+  background: #f2f4f5;
+  border-top: 1px solid var(--olx-border);
+  padding: 12px 16px;
+}
+
+.footer__copyright-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--olx-text-muted);
+}
+
+.footer__copy-text { margin-left: auto; }
+
+.footer__link-sm {
+  color: var(--olx-text-muted);
+  font-size: 12px;
+  transition: color 0.15s;
+}
+.footer__link-sm:hover { color: var(--olx-blue); }
+
+@media (max-width: 768px) {
+  .footer__main { gap: 20px; }
+  .footer__col { min-width: 120px; }
+}

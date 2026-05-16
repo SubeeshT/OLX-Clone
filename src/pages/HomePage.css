@@ -1,0 +1,196 @@
+/* ─── Hero ─── */
+.homepage__hero {
+  background: linear-gradient(135deg, #002f34 0%, #004f5a 100%);
+  padding: 32px 16px;
+}
+
+.homepage__hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.homepage__hero-text {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--olx-yellow);
+  margin-bottom: 8px;
+}
+
+.homepage__hero-sub {
+  font-size: 15px;
+  color: rgba(255,255,255,0.75);
+}
+
+/* ─── Body ─── */
+.homepage__body {
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+/* ─── Categories ─── */
+.homepage__categories {
+  background: var(--olx-white);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 28px;
+  box-shadow: var(--olx-card-shadow);
+}
+
+.homepage__cat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8px;
+}
+
+@media (max-width: 1100px) { .homepage__cat-grid { grid-template-columns: repeat(6, 1fr); } }
+@media (max-width: 800px)  { .homepage__cat-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 500px)  { .homepage__cat-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.homepage__cat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 8px 10px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background: var(--olx-light-bg);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.12s;
+}
+.homepage__cat-item:hover {
+  background: #e8f0f2;
+  transform: translateY(-2px);
+}
+.homepage__cat-item--active {
+  border-color: var(--olx-blue);
+  background: #e0f0f3;
+}
+
+.homepage__cat-img-wrap {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.homepage__cat-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.homepage__cat-emoji {
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.homepage__cat-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--olx-text-primary);
+  text-align: center;
+  line-height: 1.3;
+}
+
+/* ─── Filter Pills ─── */
+.homepage__filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.homepage__filter-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--olx-blue);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.homepage__filter-pill button {
+  color: white;
+  font-size: 14px;
+  line-height: 1;
+  opacity: 0.8;
+  transition: opacity 0.1s;
+}
+.homepage__filter-pill button:hover { opacity: 1; }
+
+/* ─── Loading ─── */
+.homepage__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 60px 0;
+  color: var(--olx-text-muted);
+  font-weight: 600;
+}
+
+/* ─── Empty ─── */
+.homepage__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 80px 0;
+  text-align: center;
+}
+.homepage__empty-icon { font-size: 56px; }
+.homepage__empty h3 { font-size: 20px; font-weight: 700; color: var(--olx-text-primary); }
+.homepage__empty p  { font-size: 14px; color: var(--olx-text-muted); }
+
+.homepage__empty-btn {
+  margin-top: 8px;
+  padding: 10px 24px;
+  background: var(--olx-yellow);
+  color: var(--olx-blue);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.homepage__empty-btn:hover { background: var(--olx-yellow-hover); }
+
+/* ─── Sections ─── */
+.homepage__section { margin-bottom: 36px; }
+
+.homepage__section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  border-bottom: 2px solid var(--olx-border);
+  padding-bottom: 10px;
+}
+
+.homepage__section-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--olx-text-primary);
+}
+
+/* ─── Product Grid ─── */
+.homepage__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1100px) { .homepage__grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 768px)  { .homepage__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 420px)  { .homepage__grid { grid-template-columns: 1fr; } }
